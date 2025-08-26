@@ -1,0 +1,17 @@
+﻿# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Environment folders
+.env/
+env/
+venv/
+seatplan_env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter and temp
+*.ipynb_checkpoints
+*.log
