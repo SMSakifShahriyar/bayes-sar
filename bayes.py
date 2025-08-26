@@ -1,11 +1,3 @@
-# bayes.py (Windows/OpenCV friendly, robust input & GUI tick)
-# Search & Rescue with Bayes' Rule + Challenge Projects
-# - Smarter searches (avoid retracing)
-# - Planned vs Actual SEP and PoD in menu
-# - Monte Carlo strategy comparison
-#
-# Requirements:
-#   pip install numpy opencv-python
 
 import sys
 import random
@@ -78,7 +70,7 @@ def safe_input(prompt: str) -> str:
         return s
 
 
-# ------------------ Core Class ------------------
+
 class Search:
     """Bayesian Search & Rescue game with 3 search areas."""
     def __init__(self, name):
@@ -208,7 +200,7 @@ class Search:
         self.__init__(self.name)
 
 
-# ------------------ UI ------------------
+
 def draw_menu(search_num, p_tuple, planned_tuple):
     p1, p2, p3 = p_tuple
     e1, e2, e3 = planned_tuple
@@ -232,7 +224,7 @@ def show_cumulative(app: Search):
     print(f"E1_total = {app.cumulative_sep(1):.3f}, E2_total = {app.cumulative_sep(2):.3f}, E3_total = {app.cumulative_sep(3):.3f}", flush=True)
 
 
-# ------------------ Monte Carlo ------------------
+
 def monte_carlo_compare(runs=10_000, seed=None):
     if seed is not None:
         random.seed(seed); np.random.seed(seed)
@@ -275,7 +267,7 @@ def monte_carlo_compare(runs=10_000, seed=None):
     return avg_A, avg_B
 
 
-# ------------------ Main ------------------
+
 def main():
     app = Search('Cape_Python')
     app.draw_map(last_known=(160, 290))
